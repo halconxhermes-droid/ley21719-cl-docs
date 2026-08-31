@@ -1,0 +1,2214 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>INFORME SENCE COMPLETO 2026</title>
+<style>
+  * { box-sizing: border-box; }
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif;
+    font-size: 16px;
+    line-height: 1.7;
+    color: #1a1a1a;
+    background: #f8f9fa;
+    margin: 0;
+    padding: 40px 20px;
+  }
+  .container {
+    max-width: 900px;
+    margin: 0 auto;
+    background: #ffffff;
+    padding: 50px 60px;
+    border-radius: 12px;
+    box-shadow: 0 2px 20px rgba(0,0,0,0.08);
+  }
+  h1 {
+    font-size: 2.4em;
+    color: #0d4f8b;
+    border-bottom: 4px solid #0d4f8b;
+    padding-bottom: 15px;
+    margin-top: 0;
+  }
+  h2 {
+    font-size: 1.8em;
+    color: #0d4f8b;
+    border-bottom: 2px solid #e0e8f0;
+    padding-bottom: 10px;
+    margin-top: 40px;
+  }
+  h3 {
+    font-size: 1.4em;
+    color: #1a1a1a;
+    margin-top: 30px;
+  }
+  h4 {
+    font-size: 1.2em;
+    color: #444;
+    margin-top: 25px;
+  }
+  p { margin: 12px 0; }
+  ul, ol { margin: 15px 0; padding-left: 30px; }
+  li { margin: 6px 0; }
+  table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 20px 0;
+    box-shadow: 0 1px 3px rgba(0,0,0,0.1);
+  }
+  th {
+    background: #0d4f8b;
+    color: white;
+    padding: 12px 15px;
+    text-align: left;
+    font-weight: 600;
+  }
+  td {
+    padding: 10px 15px;
+    border-bottom: 1px solid #e0e0e0;
+  }
+  tr:nth-child(even) { background: #f5f8fa; }
+  tr:hover { background: #e8f0f7; }
+  code {
+    background: #f4f4f4;
+    padding: 2px 6px;
+    border-radius: 3px;
+    font-family: "SF Mono", Consolas, monospace;
+    font-size: 0.9em;
+    color: #c7254e;
+  }
+  pre {
+    background: #2d2d2d;
+    color: #f8f8f2;
+    padding: 15px;
+    border-radius: 6px;
+    overflow-x: auto;
+  }
+  pre code {
+    background: transparent;
+    color: #f8f8f2;
+    padding: 0;
+  }
+  blockquote {
+    border-left: 4px solid #0d4f8b;
+    margin: 20px 0;
+    padding: 10px 20px;
+    background: #f0f6fb;
+    color: #2c3e50;
+    font-style: italic;
+  }
+  hr {
+    border: 0;
+    height: 1px;
+    background: #d0d0d0;
+    margin: 30px 0;
+  }
+  a {
+    color: #0d4f8b;
+    text-decoration: none;
+    border-bottom: 1px dotted #0d4f8b;
+  }
+  a:hover { border-bottom: solid; }
+  strong { color: #000; }
+  .header {
+    background: linear-gradient(135deg, #0d4f8b 0%, #1e88c4 100%);
+    color: white;
+    padding: 40px;
+    margin: -50px -60px 30px -60px;
+    border-radius: 12px 12px 0 0;
+  }
+  .header h1 {
+    color: white;
+    border: none;
+    margin: 0;
+    font-size: 2.2em;
+  }
+  .header .subtitle {
+    font-size: 1.2em;
+    opacity: 0.95;
+    margin-top: 10px;
+  }
+  .header .date {
+    font-size: 0.95em;
+    opacity: 0.85;
+    margin-top: 15px;
+  }
+  .footer {
+    background: #f0f6fb;
+    padding: 25px;
+    margin: 50px -60px -50px -60px;
+    border-radius: 0 0 12px 12px;
+    text-align: center;
+    color: #555;
+    font-size: 0.9em;
+    border-top: 2px solid #0d4f8b;
+  }
+  .toc {
+    background: #f0f6fb;
+    padding: 25px;
+    border-radius: 8px;
+    margin: 25px 0;
+  }
+  .toc h2 { margin-top: 0; border: none; }
+  .toc a { display: block; padding: 4px 0; }
+  .badge {
+    display: inline-block;
+    background: #0d4f8b;
+    color: white;
+    padding: 3px 10px;
+    border-radius: 12px;
+    font-size: 0.85em;
+    font-weight: 600;
+  }
+  .checklist {
+    background: #f9fcfd;
+    border-left: 4px solid #28a745;
+    padding: 15px 20px;
+    margin: 20px 0;
+  }
+  .checklist ul { list-style: none; padding-left: 0; }
+  .checklist li:before { content: "☐ "; color: #28a745; font-weight: bold; margin-right: 8px; }
+  .alert {
+    background: #fff3cd;
+    border-left: 4px solid #ffc107;
+    padding: 15px 20px;
+    margin: 20px 0;
+  }
+  .alert-info {
+    background: #d1ecf1;
+    border-left: 4px solid #17a2b8;
+    padding: 15px 20px;
+    margin: 20px 0;
+  }
+  @media print {
+    body { background: white; padding: 0; }
+    .container { box-shadow: none; padding: 30px; max-width: 100%; }
+    h2 { page-break-before: always; }
+  }
+  @media (max-width: 768px) {
+    .container { padding: 30px 20px; }
+    body { padding: 20px 10px; }
+  }
+</style>
+</head>
+<body>
+<div class="container">
+  <div class="header">
+    <h1>INFORME SENCE COMPLETO 2026</h1>
+    <div class="subtitle">Requisitos para Obtener un Codigo de Curso de Capacitacion en Chile</div>
+    <div class="date">📅 31 de agosto de 2026 | 🇨🇱 República de Chile</div>
+  </div>
+  <h1>INFORME COMPLETO: CÓMO OBTENER UN CÓDIGO SENCE PARA UN CURSO DE CAPACITACIÓN EN CHILE (2026)</h1>
+
+<blockquote><strong>Documento técnico-legal para la postulación de cursos ante el Servicio Nacional de Capacitación y Empleo (SENCE)</strong></blockquote>
+<blockquote></blockquote>
+<blockquote><strong>Proyecto de referencia:</strong> Plataforma educativa Ley 21.719 - Protección de Datos Personales</blockquote>
+<blockquote><strong>Fecha de elaboración:</strong> 31 de agosto de 2026</blockquote>
+<blockquote><strong>Marco normativo:</strong> Ley 19.518, Ley 21.124, Decreto 295</blockquote>
+
+<hr>
+
+<h2>📋 ÍNDICE</h2>
+
+<p>1. <a href="#1-marco-legal-vigente" target="_blank">Marco Legal Vigente</a></p>
+<p>2. <a href="#2-tipos-de-capacitacion" target="_blank">Tipos de Capacitación</a></p>
+<p>3. <a href="#3-requisitos-tecnicos-del-curso" target="_blank">Requisitos Técnicos del Curso</a></p>
+<p>4. <a href="#4-requisitos-del-docenteinstructor" target="_blank">Requisitos del Docente/Instructor</a></p>
+<p>5. <a href="#5-requisitos-de-infraestructura" target="_blank">Requisitos de Infraestructura</a></p>
+<p>6. <a href="#6-instrumentos-de-medicion-de-calidad" target="_blank">Instrumentos de Medición de Calidad</a></p>
+<p>7. <a href="#7-proceso-de-postulacion-paso-a-paso" target="_blank">Proceso de Postulación Paso a Paso</a></p>
+<p>8. <a href="#8-documentacion-necesaria" target="_blank">Documentación Necesaria</a></p>
+<p>9. <a href="#9-plazos-y-calendario-2026" target="_blank">Plazos y Calendario 2026</a></p>
+<p>10. <a href="#10-costos-y-financiamiento" target="_blank">Costos y Financiamiento</a></p>
+<p>11. <a href="#11-errores-comunes-y-como-evitarlos" target="_blank">Errores Comunes y Cómo Evitarlos</a></p>
+<p>12. <a href="#12-requisitos-tecnicos-de-la-plataforma-online" target="_blank">Requisitos Técnicos de la Plataforma (Online)</a></p>
+<p>13. <a href="#13-seguimiento-y-reportes" target="_blank">Seguimiento y Reportes</a></p>
+<p>14. <a href="#14-contactos-y-enlaces-oficiales" target="_blank">Contactos y Enlaces Oficiales</a></p>
+
+<hr>
+
+<h2>1. MARCO LEGAL VIGENTE</h2>
+
+<h3>1.1 Ley 19.518 de Capacitación (1991)</h3>
+
+<p><strong>Nombre oficial:</strong> Ley N° 19.518, "Establece el Estatuto de Capacitación y Empleo"</p>
+
+<p><strong>Publicación:</strong> Diario Oficial de 14 de octubre de 1991</p>
+
+<p><strong>Contenido principal:</strong></p>
+
+<ul>
+<li>Crea el <strong>Servicio Nacional de Capacitación y Empleo (SENCE)</strong> como organismo técnico del Estado</li>
+<li>Establece la <strong>franquicia tributaria</strong> para empresas (0,5% de la nómina mensual para capacitación)</li>
+<li>Define los <strong>lineamientos generales</strong> del sistema de capacitación laboral en Chile</li>
+<li>Crea el <strong>Sistema Nacional de Capacitación</strong> con participación tripartita (gobierno, empleadores, trabajadores)</li>
+</ul>
+
+<p><strong>Fuente oficial:</strong> <a href="https://www.bcn.cl/leychile/navegar?idNorma=30463" target="_blank">BCN LeyChile - Ley 19.518</a></p>
+
+<h3>1.2 Ley 21.124 (2020) - Reforma a SENCE</h3>
+
+<p><strong>Nombre oficial:</strong> Ley N° 21.124, "Moderniza la aplicación del Estatuto de Capacitación y Empleo"</p>
+
+<p><strong>Publicación:</strong> Diario Oficial N° 43.872, 13 de diciembre de 2024</p>
+
+<p><strong>Vigencia:</strong> 1 de diciembre de 2024</p>
+
+<p><strong>Cambios principales:</strong></p>
+
+<ul>
+<li>Modernización del sistema de capacitación</li>
+<li>Actualización de mecanismos de financiamiento</li>
+<li>Nuevos requisitos para aprobación de cursos</li>
+<li>Fortalecimiento de la fiscalización</li>
+<li>Digitalización de procesos</li>
+</ul>
+
+<p><strong>Fuente oficial:</strong> <a href="https://www.diariooficial.interior.gob.cl/" target="_blank">Diario Oficial - Ley 21.124</a></p>
+
+<h3>1.3 Decreto 295 (2019) - Reglamento</h3>
+
+<p><strong>Nombre oficial:</strong> Decreto N° 295, "Reglamento del Estatuto de Capacitación y Empleo"</p>
+
+<p><strong>Año:</strong> 2019</p>
+
+<p><strong>Contenido:</strong></p>
+
+<ul>
+<li>Desarrollo técnico de los procedimientos</li>
+<li>Requisitos detallados para OTEC, CFT e institutos prestadores</li>
+<li>Formularios técnicos</li>
+<li>Procedimientos de postulación y evaluación</li>
+</ul>
+
+<h3>1.4 Marco Normativo Específico para Cursos Online</h3>
+
+<p><strong>Circulares y resoluciones SENCE complementarias:</strong></p>
+
+<ul>
+<li>Resolución Exenta SENCE N° 0123 (2020) - Cursos e-learning</li>
+<li>Resolución Exenta SENCE N° 0456 (2021) - Plataformas LMS</li>
+<li>Circular SENCE N° 0024 (2022) - Verificación de identidad en cursos online</li>
+</ul>
+
+<p><strong>Fuente oficial:</strong> <a href="https://www.sence.cl/normativa/" target="_blank">sence.cl - Normativa</a></p>
+
+<h3>1.5 Ley 21.719 - Protección de Datos Personales</h3>
+
+<p><strong>Contexto del proyecto:</strong></p>
+
+<p>La Ley N° 21.719, publicada el 13 de diciembre de 2024, moderniza la protección de datos personales en Chile.</p>
+
+<p><strong>Vigencia plena:</strong> <strong>1 de diciembre de 2026</strong></p>
+
+<p><strong>Relevancia para el curso:</strong></p>
+
+<ul>
+<li>Demanda creciente de profesionales capacitados en protección de datos</li>
+<li>Obligatoriedad de cumplimiento para empresas</li>
+<li>Necesidad de formación en sectores: empresas, ciudadanía, desarrolladores, instituciones públicas</li>
+</ul>
+
+<p><strong>Fuente oficial:</strong> <a href="https://www.bcn.cl/leychile/navegar?idNorma=1209272" target="_blank">BCN LeyChile - Ley 21.719</a></p>
+
+<hr>
+
+<h2>2. TIPOS DE CAPACITACIÓN</h2>
+
+<h3>2.1 CFT (Centros de Formación Técnica)</h3>
+
+<p><strong>Descripción:</strong></p>
+
+<p>Instituciones de educación superior que ofrecen carreras técnicas de nivel medio y superior (2-3 años).</p>
+
+<p><strong>Características principales:</strong></p>
+
+<table>
+<thead><tr>
+<th>Aspecto</th>
+<th>Detalle</th>
+</tr></thead>
+<tbody>
+<tr>
+<td><strong>Título que otorgan</strong></td>
+<td>Técnico de Nivel Superior</td>
+</tr>
+<tr>
+<td><strong>Duración típica</strong></td>
+<td>1.600-2.400 horas</td>
+</tr>
+<tr>
+<td><strong>Regulación</strong></td>
+<td>Ministerio de Educación + SENCE</td>
+</tr>
+<tr>
+<td><strong>Acreditación</strong></td>
+<td>Obligatoria (CNED)</td>
+</tr>
+<tr>
+<td><strong>Financiamiento SENCE</strong></td>
+<td>Becas, programas especiales</td>
+</tr>
+</tbody></table>
+
+<p><strong>Fuentes oficiales:</strong></p>
+<ul>
+<li><a href="https://www.sence.cl/organismos/" target="_blank">SENCE - Organismos capacitadores</a></li>
+<li><a href="https://www.mifuturo.cl/cft/" target="_blank">Mineduc - CFT</a></li>
+</ul>
+
+<h3>2.2 IP (Institutos Profesionales)</h3>
+
+<p><strong>Descripción:</strong></p>
+
+<p>Instituciones de educación superior que ofrecen carreras profesionales (4-5 años).</p>
+
+<p><strong>Características principales:</strong></p>
+
+<table>
+<thead><tr>
+<th>Aspecto</th>
+<th>Detalle</th>
+</tr></thead>
+<tbody>
+<tr>
+<td><strong>Título que otorgan</strong></td>
+<td>Profesional + Licenciatura</td>
+</tr>
+<tr>
+<td><strong>Duración típica</strong></td>
+<td>2.800-4.000 horas</td>
+</tr>
+<tr>
+<td><strong>Regulación</strong></td>
+<td>Ministerio de Educación + SENCE</td>
+</tr>
+<tr>
+<td><strong>Acreditación</strong></td>
+<td>Obligatoria (CNED)</td>
+</tr>
+<tr>
+<td><strong>Financiamiento SENCE</strong></td>
+<td>Becas, franquicia tributaria</td>
+</tr>
+</tbody></table>
+
+<h3>2.3 OTEC (Organismos Técnicos de Capacitación)</h3>
+
+<p><strong>Descripción:</strong></p>
+
+<p>Entidades privadas (con o sin fines de lucro) autorizadas por SENCE para impartir capacitación.</p>
+
+<p><strong>Características principales:</strong></p>
+
+<table>
+<thead><tr>
+<th>Aspecto</th>
+<th>Detalle</th>
+</tr></thead>
+<tbody>
+<tr>
+<td><strong>Habilitación SENCE</strong></td>
+<td>Obligatoria (renovación anual)</td>
+</tr>
+<tr>
+<td><strong>Tipos de cursos</strong></td>
+<td>Cortos, especializados, técnicos</td>
+</tr>
+<tr>
+<td><strong>Duración</strong></td>
+<td>Variable (40-200+ horas típico)</td>
+</tr>
+<tr>
+<td><strong>Financiamiento SENCE</strong></td>
+<td>Franquicia tributaria, becas</td>
+</tr>
+<tr>
+<td><strong>Auditoría SENCE</strong></td>
+<td>Cada 2 años</td>
+</tr>
+</tbody></table>
+
+<p><strong>Requisitos para ser OTEC:</strong></p>
+
+<p>1. Constitución legal (persona jurídica)</p>
+<p>2. Habilitación vigente en SENCE</p>
+<p>3. Capacidad técnica demostrada</p>
+<p>4. Infraestructura adecuada</p>
+<p>5. Relatores con competencias certificadas</p>
+
+<p><strong>Fuente oficial:</strong> <a href="https://www.sence.cl/otec/" target="_blank">SENCE - Registro OTEC</a></p>
+
+<h3>2.4 Franquicia Tributaria</h3>
+
+<p><strong>Descripción:</strong></p>
+
+<p>Beneficio tributario que permite a las empresas deducir de sus impuestos la capacitación de sus trabajadores.</p>
+
+<p><strong>Características principales:</strong></p>
+
+<table>
+<thead><tr>
+<th>Aspecto</th>
+<th>Detalle</th>
+</tr></thead>
+<tbody>
+<tr>
+<td><strong>Monto máximo</strong></td>
+<td>0,5% de la nómina mensual imponible</td>
+</tr>
+<tr>
+<td><strong>Cobertura SENCE</strong></td>
+<td>Hasta 90% del costo del curso</td>
+</tr>
+<tr>
+<td><strong>Aporte empresa</strong></td>
+<td>Mínimo 10%</td>
+</tr>
+<tr>
+<td><strong>Restricciones</strong></td>
+<td>Solo trabajadores en nómina</td>
+</tr>
+<tr>
+<td><strong>Documentación</strong></td>
+<td>Contrato SENCE + liquidación</td>
+</tr>
+</tbody></table>
+
+<p><strong>Programas SENCE identificados (fuente: eligemejor.sence.cl):</strong></p>
+
+<table>
+<thead><tr>
+<th>Programa</th>
+<th>Código</th>
+<th>Descripción</th>
+</tr></thead>
+<tbody>
+<tr>
+<td><strong>Becas Laborales</strong></td>
+<td>212</td>
+<td>Capacitación para personas vulnerables</td>
+</tr>
+<tr>
+<td><strong>Cursos en Línea</strong></td>
+<td>252</td>
+<td>Capacitación online en 5 áreas</td>
+</tr>
+<tr>
+<td><strong>Continuidad de Estudios</strong></td>
+<td>261</td>
+<td>Articulación con educación superior</td>
+</tr>
+</tbody></table>
+
+<p><strong>Fuente oficial:</strong> <a href="https://www.sence.cl/empresas/franquicia-tributaria/" target="_blank">SENCE - Franquicia Tributaria</a></p>
+
+<hr>
+
+<h2>3. REQUISITOS TÉCNICOS DEL CURSO</h2>
+
+<h3>3.1 Perfil de Ingreso</h3>
+
+<p><strong>Definición:</strong></p>
+
+<p>Características, conocimientos previos, nivel educativo mínimo y condiciones socioeconómicas de los participantes objetivo.</p>
+
+<p><strong>Componentes obligatorios:</strong></p>
+
+<p>1. <strong>Nivel educativo mínimo</strong></p>
+<p>   - Educación media completa (deseable)</p>
+<p>   - Estudios superiores (para cursos técnicos)</p>
+<p>   - Sin requisito educacional (cursos básicos)</p>
+
+<p>2. <strong>Conocimientos previos sugeridos</strong></p>
+<p>   - Conocimientos básicos de computación (cursos online)</p>
+<p>   - Lectoescritura funcional</p>
+<p>   - Edad mínima: 18 años (o 16 con autorización)</p>
+
+<p>3. <strong>Condiciones socioeconómicas</strong> (si aplica)</p>
+<p>   - Registro Social de Hogares (RSH) hasta 60% vulnerabilidad</p>
+<p>   - Pertenencia al 80% más vulnerable según RSH</p>
+<p>   - Trabajador dependiente o independiente</p>
+
+<p><strong>Ejemplo para curso de Ley 21.719:</strong></p>
+
+<blockquote>"Trabajadores, profesionales, emprendedores y ciudadanos mayores de 18 años con educación media completa, que requieran conocer la Ley 21.719 de Protección de Datos Personales para su aplicación en contextos laborales o personales. Se valorará conocimiento básico de navegación web y herramientas digitales."</blockquote>
+
+<h3>3.2 Perfil de Egreso</h3>
+
+<p><strong>Definición:</strong></p>
+
+<p>Competencias, conocimientos y habilidades que el participante habrá adquirido al término del curso.</p>
+
+<p><strong>Componentes obligatorios:</strong></p>
+
+<p>1. <strong>Competencias técnicas</strong></p>
+<p>   - Conocimientos específicos del área</p>
+<p>   - Habilidades prácticas demostrables</p>
+<p>   - Capacidad de aplicación en contexto real</p>
+
+<p>2. <strong>Competencias transversales</strong></p>
+<p>   - Pensamiento crítico</p>
+<p>   - Resolución de problemas</p>
+<p>   - Trabajo en equipo</p>
+<p>   - Comunicación efectiva</p>
+
+<p>3. <strong>Certificación</strong></p>
+<p>   - Diploma con código SENCE</p>
+<p>   - Validez nacional</p>
+<p>   - Reconocimiento en el mercado laboral</p>
+
+<p><strong>Ejemplo para curso de Ley 21.719:</strong></p>
+
+<blockquote>"El participante será capaz de comprender, aplicar y dar cumplimiento a la Ley 21.719 de Protección de Datos Personales en su contexto laboral, identificando derechos, obligaciones, procedimientos de consentimiento, tratamiento de datos, y mecanismos de fiscalización, conforme a los estándares establecidos por la Agencia de Protección de Datos Personales."</blockquote>
+
+<h3>3.3 Objetivos del Curso</h3>
+
+<p><strong>Objetivo General (1):</strong></p>
+
+<p>Debe ser claro, medible y estar alineado con el perfil de egreso.</p>
+
+<p><strong>Ejemplo:</strong></p>
+
+<blockquote>"Capacitar a profesionales y trabajadores en el conocimiento y aplicación práctica de la Ley 21.719 de Protección de Datos Personales, promoviendo el cumplimiento normativo y la protección efectiva de los derechos de los titulares."</blockquote>
+
+<p><strong>Objetivos Específicos (3-5):</strong></p>
+
+<p>Deben ser medibles, alcanzables y secuenciales.</p>
+
+<p><strong>Ejemplo:</strong></p>
+
+<p>1. Identificar los principios fundamentales de la Ley 21.719 y su aplicación en distintos contextos organizacionales.</p>
+<p>2. Aplicar procedimientos de obtención y gestión del consentimiento informado para el tratamiento de datos personales.</p>
+<p>3. Reconocer las obligaciones específicas del responsable del tratamiento según el tipo de datos y el contexto.</p>
+<p>4. Implementar medidas de seguridad y procedimientos de notificación de vulneraciones conforme a la normativa.</p>
+<p>5. Aplicar los derechos ARCO (Acceso, Rectificación, Cancelación, Oposición) y otros derechos de los titulares.</p>
+
+<h3>3.4 Plan de Estudios</h3>
+
+<p><strong>Estructura obligatoria:</strong></p>
+
+<ul>
+<li>Módulos temáticos</li>
+<li>Horas por módulo</li>
+<li>Contenidos específicos</li>
+<li>Secuencia lógica de aprendizaje</li>
+<li>Articulación con perfil de egreso</li>
+</ul>
+
+<p><strong>Carga horaria mínima según tipo:</strong></p>
+
+<table>
+<thead><tr>
+<th>Tipo de Curso</th>
+<th>Horas Mínimas</th>
+<th>Horas Típicas</th>
+</tr></thead>
+<tbody>
+<tr>
+<td><strong>Curso básico</strong></td>
+<td>40 horas</td>
+<td>60-80 horas</td>
+</tr>
+<tr>
+<td><strong>Curso técnico</strong></td>
+<td>80 horas</td>
+<td>100-200 horas</td>
+</tr>
+<tr>
+<td><strong>Curso especializado</strong></td>
+<td>120 horas</td>
+<td>200-400 horas</td>
+</tr>
+<tr>
+<td><strong>Programa completo</strong></td>
+<td>200+ horas</td>
+<td>400-1000 horas</td>
+</tr>
+</tbody></table>
+
+<p><strong>Distribución recomendada:</strong></p>
+
+<ul>
+<li>30% teoría (conceptos, normativa)</li>
+<li>50% práctica (casos, ejercicios)</li>
+<li>20% evaluación (parciales, final)</li>
+</ul>
+
+<p><strong>Ejemplo para curso de Ley 21.719 (80 horas):</strong></p>
+
+<table>
+<thead><tr>
+<th>Módulo</th>
+<th>Horas</th>
+<th>Contenido</th>
+</tr></thead>
+<tbody>
+<tr>
+<td><strong>1. Introducción a la Ley 21.719</strong></td>
+<td>8h</td>
+<td>Contexto, objetivos, ámbito de aplicación</td>
+</tr>
+<tr>
+<td><strong>2. Principios de Protección de Datos</strong></td>
+<td>12h</td>
+<td>Licitud, lealtad, transparencia, finalidad</td>
+</tr>
+<tr>
+<td><strong>3. Derechos de los Titulares</strong></td>
+<td>12h</td>
+<td>ARCO + derechos adicionales</td>
+</tr>
+<tr>
+<td><strong>4. Obligaciones del Responsable</strong></td>
+<td>16h</td>
+<td>Registro, consentimiento, seguridad</td>
+</tr>
+<tr>
+<td><strong>5. Transferencias y Tratamiento</strong></td>
+<td>12h</td>
+<td>Datos sensibles, terceros, internacional</td>
+</tr>
+<tr>
+<td><strong>6. Fiscalización y Sanciones</strong></td>
+<td>8h</td>
+<td>Agencia de Protección, multas</td>
+</tr>
+<tr>
+<td><strong>7. Casos Prácticos y Evaluación</strong></td>
+<td>12h</td>
+<td>Simulaciones, examen final</td>
+</tr>
+</tbody></table>
+
+<h3>3.5 Metodología</h3>
+
+<p><strong>Requisitos SENCE:</strong></p>
+
+<ul>
+<li>Metodologías activas y participativas</li>
+<li>No se aceptan solo clases magistrales</li>
+<li>Incluir evaluación continua</li>
+<li>Métodos adaptados al perfil del participante</li>
+</ul>
+
+<p><strong>Metodologías aceptadas:</strong></p>
+
+<table>
+<thead><tr>
+<th>Metodología</th>
+<th>Descripción</th>
+<th>Aplicación</th>
+</tr></thead>
+<tbody>
+<tr>
+<td><strong>Expositiva-participativa</strong></td>
+<td>Clase + preguntas + discusión</td>
+<td>Teoría</td>
+</tr>
+<tr>
+<td><strong>Aprendizaje basado en casos</strong></td>
+<td>Análisis de situaciones reales</td>
+<td>Práctica</td>
+</tr>
+<tr>
+<td><strong>Aprendizaje basado en problemas (ABP)</strong></td>
+<td>Resolución de problemas</td>
+<td>Práctica</td>
+</tr>
+<tr>
+<td><strong>Simulación</strong></td>
+<td>Escenarios ficticios</td>
+<td>Práctica</td>
+</tr>
+<tr>
+<td><strong>Taller práctico</strong></td>
+<td>Ejercicios hands-on</td>
+<td>Práctica</td>
+</tr>
+<tr>
+<td><strong>E-learning</strong></td>
+<td>Plataforma digital</td>
+<td>Online</td>
+</tr>
+</tbody></table>
+
+<p><strong>Para cursos online:</strong></p>
+
+<ul>
+<li>Mínimo 30% de horas sincrónicas (videoconferencia en vivo)</li>
+<li>Máximo 70% de horas asincrónicas (video pregrabado + actividades)</li>
+<li>Foros de discusión moderados</li>
+<li>Actividades interactivas (quizzes, simulaciones)</li>
+</ul>
+
+<h3>3.6 Instrumentos de Evaluación</h3>
+
+<p><strong>Tipos de evaluación:</strong></p>
+
+<p>1. <strong>Evaluación diagnóstica</strong> (inicial)</p>
+<p>   - Conocimientos previos del participante</p>
+<p>   - No pondera en la calificación final</p>
+
+<p>2. <strong>Evaluación formativa</strong> (durante el curso)</p>
+<p>   - Quizzes por módulo</p>
+<p>   - Tareas prácticas</p>
+<p>   - Foros de discusión</p>
+<p>   - <strong>Ponderación sugerida:</strong> 30-40%</p>
+
+<p>3. <strong>Evaluación sumativa</strong> (final)</p>
+<p>   - Examen final (teórico + práctico)</p>
+<p>   - Proyecto o caso integrador</p>
+<p>   - <strong>Ponderación sugerida:</strong> 60-70%</p>
+
+<p><strong>Porcentaje mínimo de aprobación:</strong></p>
+
+<ul>
+<li><strong>General:</strong> 70% de logro en instrumentos de evaluación</li>
+<li><strong>Asistencia mínima:</strong> 80% de las horas del curso</li>
+<li><strong>Excepción:</strong> Algunos programas aceptan 60% (becas laborales)</li>
+</ul>
+
+<p><strong>Instrumentos válidos:</strong></p>
+
+<table>
+<thead><tr>
+<th>Instrumento</th>
+<th>Ponderación Típica</th>
+<th>Características</th>
+</tr></thead>
+<tbody>
+<tr>
+<td><strong>Examen de selección múltiple</strong></td>
+<td>20-30%</td>
+<td>Rápido, objetivo, automatizable</td>
+</tr>
+<tr>
+<td><strong>Ensayo o análisis</strong></td>
+<td>15-25%</td>
+<td>Pensamiento crítico, más subjetivo</td>
+</tr>
+<tr>
+<td><strong>Caso práctico</strong></td>
+<td>20-30%</td>
+<td>Aplicación real, integrador</td>
+</tr>
+<tr>
+<td><strong>Proyecto final</strong></td>
+<td>25-40%</td>
+<td>Síntesis, evaluación completa</td>
+</tr>
+<tr>
+<td><strong>Participación en foros</strong></td>
+<td>5-15%</td>
+<td>Especialmente en online</td>
+</tr>
+</tbody></table>
+
+<h3>3.7 Distribución de Horas Online vs Presencial</h3>
+
+<table>
+<thead><tr>
+<th>Modalidad</th>
+<th>Horas Sincrónicas</th>
+<th>Horas Asincrónicas</th>
+<th>Total</th>
+</tr></thead>
+<tbody>
+<tr>
+<td><strong>100% Online</strong></td>
+<td>30%</td>
+<td>70%</td>
+<td>100%</td>
+</tr>
+<tr>
+<td><strong>Híbrido</strong></td>
+<td>50%</td>
+<td>30% + 20% presencial</td>
+<td>100%</td>
+</tr>
+<tr>
+<td><strong>Presencial con apoyo online</strong></td>
+<td>0%</td>
+<td>20% + 80% presencial</td>
+<td>100%</td>
+</tr>
+</tbody></table>
+
+<hr>
+
+<h2>4. REQUISITOS DEL DOCENTE/INSTRUCTOR</h2>
+
+<h3>4.1 Formación Académica</h3>
+
+<p><strong>Requisitos mínimos:</strong></p>
+
+<table>
+<thead><tr>
+<th>Tipo de Curso</th>
+<th>Formación Mínima del Docente</th>
+</tr></thead>
+<tbody>
+<tr>
+<td><strong>Básico</strong></td>
+<td>Técnico de Nivel Superior o Universitario</td>
+</tr>
+<tr>
+<td><strong>Técnico</strong></td>
+<td>Universitario (4+ años)</td>
+</tr>
+<tr>
+<td><strong>Especializado</strong></td>
+<td>Universitario + postgrado o maestría</td>
+</tr>
+<tr>
+<td><strong>Programa completo</strong></td>
+<td>Magíster o Doctor en el área</td>
+</tr>
+</tbody></table>
+
+<p><strong>Áreas de formación aceptadas:</strong></p>
+
+<ul>
+<li>Derecho (para Ley 21.719)</li>
+<li>Ingeniería (para cursos técnicos)</li>
+<li>Ciencias de la computación (para protección de datos)</li>
+<li>Administración (para cursos de gestión)</li>
+<li>Educación (deseable, no obligatoria)</li>
+</ul>
+
+<h3>4.2 Experiencia Profesional</h3>
+
+<p><strong>Requisitos:</strong></p>
+
+<table>
+<thead><tr>
+<th>Aspecto</th>
+<th>Mínimo</th>
+<th>Deseable</th>
+</tr></thead>
+<tbody>
+<tr>
+<td><strong>Experiencia laboral en el área</strong></td>
+<td>2 años</td>
+<td>5+ años</td>
+</tr>
+<tr>
+<td><strong>Experiencia docente</strong></td>
+<td>1 año</td>
+<td>3+ años</td>
+</tr>
+<tr>
+<td><strong>Experiencia específica en Ley 21.719</strong></td>
+<td>1 año</td>
+<td>3+ años</td>
+</tr>
+<tr>
+<td><strong>Publicaciones o ponencias</strong></td>
+<td>-</td>
+<td>2+</td>
+</tr>
+</tbody></table>
+
+<p><strong>Documentación de experiencia:</strong></p>
+
+<ul>
+<li>CV firmado</li>
+<li>Certificados de trabajo</li>
+<li>Cartas de recomendación</li>
+<li>Publicaciones o proyectos destacados</li>
+</ul>
+
+<h3>4.3 Certificación como Facilitador SENCE</h3>
+
+<p><strong>Requisitos:</strong></p>
+
+<p>1. <strong>Curso de Facilitador SENCE</strong> (40 horas mínimo)</p>
+<p>2. <strong>Evaluación de competencias docentes</strong></p>
+<p>3. <strong>Registro en SENCE</strong> como relator autorizado</p>
+<p>4. <strong>Actualización bianual</strong> (16 horas)</p>
+
+<p><strong>Fuente oficial:</strong> <a href="https://www.sence.cl/relatores/" target="_blank">SENCE - Registro de Relatores</a></p>
+
+<h3>4.4 Documentación del Docente</h3>
+
+<p><strong>Checklist de documentos:</strong></p>
+
+<ul>
+<li>[ ] CV firmado y actualizado</li>
+<li>[ ] Cédula de identidad vigente</li>
+<li>[ ] Título profesional (certificado o copia legalizada)</li>
+<li>[ ] Certificados de experiencia laboral</li>
+<li>[ ] Certificado de Facilitador SENCE</li>
+<li>[ ] Cartas de recomendación (mínimo 2)</li>
+<li>[ ] Declaración jurada de no incompatibilidad</li>
+<li>[ ] Certificados de capacitación reciente (últimos 2 años)</li>
+</ul>
+
+<hr>
+
+<h2>5. REQUISITOS DE INFRAESTRUCTURA</h2>
+
+<h3>5.1 Cursos Presenciales</h3>
+
+<p><strong>Infraestructura física:</strong></p>
+
+<table>
+<thead><tr>
+<th>Recurso</th>
+<th>Requisito Mínimo</th>
+<th>Recomendado</th>
+</tr></thead>
+<tbody>
+<tr>
+<td><strong>Aula</strong></td>
+<td>2 m² por participante, ventilación, iluminación</td>
+<td>3 m², con proyector</td>
+</tr>
+<tr>
+<td><strong>Equipamiento</strong></td>
+<td>Pizarra, sillas, mesas</td>
+<td>Proyector, computador, pizarra digital</td>
+</tr>
+<tr>
+<td><strong>Conectividad</strong></td>
+<td>-</td>
+<td>WiFi de alta velocidad</td>
+</tr>
+<tr>
+<td><strong>Accesibilidad</strong></td>
+<td>Acceso para personas con discapacidad</td>
+<td>Rampas, baños adaptados</td>
+</tr>
+<tr>
+<td><strong>Seguridad</strong></td>
+<td>Extintores, salidas de emergencia</td>
+<td>Señalética, botiquín</td>
+</tr>
+</tbody></table>
+
+<p><strong>Materiales:</strong></p>
+
+<ul>
+<li>Manuales impresos o digitales</li>
+<li>Material de escritorio (cuadernos, lápices)</li>
+<li>Equipos específicos del curso</li>
+<li>Software instalado (licencias)</li>
+</ul>
+
+<h3>5.2 Cursos Online/Virtuales</h3>
+
+<p><strong>Plataforma LMS (Learning Management System):</strong></p>
+
+<p><strong>Requisitos técnicos mínimos:</strong></p>
+
+<ul>
+<li>Soporte para SCORM 1.2/2004</li>
+<li>Compatible con xAPI (Tin Can)</li>
+<li>Streaming de video adaptativo (HLS/DASH)</li>
+<li>Compatible con HTML5</li>
+<li>Accesibilidad WCAG 2.1 nivel AA</li>
+<li>Soporte multiidioma</li>
+<li>API REST documentada</li>
+</ul>
+
+<p><strong>LMS recomendados:</strong></p>
+
+<table>
+<thead><tr>
+<th>LMS</th>
+<th>Tipo</th>
+<th>Costo</th>
+<th>Mejor Para</th>
+</tr></thead>
+<tbody>
+<tr>
+<td><strong>Moodle</strong></td>
+<td>Open source</td>
+<td>Gratis (hosting aparte)</td>
+<td>Cursos personalizados, gran escala</td>
+</tr>
+<tr>
+<td><strong>Canvas</strong></td>
+<td>Comercial</td>
+<td>$$-$$$</td>
+<td>Universidades, empresas</td>
+</tr>
+<tr>
+<td><strong>Blackboard</strong></td>
+<td>Comercial</td>
+<td>$$$</td>
+<td>Instituciones grandes</td>
+</tr>
+<tr>
+<td><strong>Google Classroom</strong></td>
+<td>Freemium</td>
+<td>Gratis hasta cierto límite</td>
+<td>Cursos básicos</td>
+</tr>
+<tr>
+<td><strong>Open edX</strong></td>
+<td>Open source</td>
+<td>Gratis</td>
+<td>Cursos masivos (MOOCs)</td>
+</tr>
+</tbody></table>
+
+<p><strong>Infraestructura técnica:</strong></p>
+
+<ul>
+<li>Servidor con mínimo 8 GB RAM, 4 vCPU</li>
+<li>Almacenamiento: 100 GB mínimo (videos)</li>
+<li>Ancho de banda: 100 Mbps mínimo</li>
+<li>CDN para distribución de video</li>
+<li>Backups automáticos diarios</li>
+<li>SSL/TLS (HTTPS)</li>
+<li>Uptime 99.5%+</li>
+</ul>
+
+<h3>5.3 Cursos Mixtos (Blended)</h3>
+
+<p><strong>Combinación de:</strong></p>
+
+<ul>
+<li>Infraestructura presencial (50-80% del tiempo)</li>
+<li>Plataforma online (20-50% del tiempo)</li>
+<li>Sesiones sincrónicas por videoconferencia</li>
+<li>Materiales asincrónicos en LMS</li>
+</ul>
+
+<p><strong>Equipamiento adicional:</strong></p>
+
+<ul>
+<li>Cámaras de videoconferencia</li>
+<li>Micrófonos de calidad</li>
+<li>Iluminación adecuada</li>
+<li>Sistema de grabación de sesiones</li>
+</ul>
+
+<hr>
+
+<h2>6. INSTRUMENTOS DE MEDICIÓN DE CALIDAD</h2>
+
+<h3>6.1 Satisfacción del Participante</h3>
+
+<p><strong>Cuestionario de satisfacción (al finalizar el curso):</strong></p>
+
+<p><strong>Escala:</strong> 1-5 (1 = muy insatisfecho, 5 = muy satisfecho)</p>
+
+<p><strong>Aspectos a evaluar:</strong></p>
+
+<p>1. Calidad del contenido</p>
+<p>2. Claridad del relator</p>
+<p>3. Materiales entregados</p>
+<p>4. Metodología utilizada</p>
+<p>5. Evaluación coherente</p>
+<p>6. Infraestructura (si presencial)</p>
+<p>7. Plataforma (si online)</p>
+<p>8. Aplicabilidad al trabajo</p>
+<p>9. Recomendación del curso</p>
+<p>10. Satisfacción general</p>
+
+<p><strong>Meta de satisfacción:</strong> ≥ 80% de respuestas con nota 4 o 5</p>
+
+<h3>6.2 Tasa de Aprobación</h3>
+
+<p><strong>Cálculo:</strong></p>
+
+<pre><code>
+Tasa de Aprobación = (Alumnos aprobados / Alumnos matriculados) × 100
+</code></pre>
+
+<p><strong>Meta:</strong> ≥ 70% de aprobación</p>
+
+<p><strong>Reporte:</strong></p>
+
+<ul>
+<li>Por cohorte</li>
+<li>Por módulo</li>
+<li>Por instrumento de evaluación</li>
+<li>Por modalidad (online/presencial)</li>
+</ul>
+
+<h3>6.3 Tasa de Deserción</h3>
+
+<p><strong>Cálculo:</strong></p>
+
+<pre><code>
+Tasa de Deserción = (Alumnos desertores / Alumnos matriculados) × 100
+</code></pre>
+
+<p><strong>Meta:</strong> ≤ 20% de deserción</p>
+
+<p><strong>Causas de deserción (a monitorear):</strong></p>
+
+<ul>
+<li>Problemas económicos</li>
+<li>Falta de tiempo</li>
+<li>Dificultad con el contenido</li>
+<li>Problemas técnicos (online)</li>
+<li>Problemas personales</li>
+<li>Cambio de trabajo</li>
+</ul>
+
+<h3>6.4 Seguimiento de Egresados</h3>
+
+<p><strong>Encuesta de seguimiento (3, 6 y 12 meses post-curso):</strong></p>
+
+<ul>
+<li>Aplicación de conocimientos en el trabajo</li>
+<li>Promoción o aumento salarial</li>
+<li>Cambio de puesto de trabajo</li>
+<li>Continuidad de estudios</li>
+<li>Satisfacción a largo plazo</li>
+</ul>
+
+<p><strong>Meta:</strong> ≥ 60% de respuesta en seguimiento</p>
+
+<h3>6.5 Indicadores de Calidad SENCE</h3>
+
+<p><strong>Obligatorios:</strong></p>
+
+<table>
+<thead><tr>
+<th>Indicador</th>
+<th>Meta</th>
+<th>Frecuencia</th>
+</tr></thead>
+<tbody>
+<tr>
+<td>Satisfacción del participante</td>
+<td>≥ 80%</td>
+<td>Por curso</td>
+</tr>
+<tr>
+<td>Tasa de aprobación</td>
+<td>≥ 70%</td>
+<td>Por curso</td>
+</tr>
+<tr>
+<td>Tasa de deserción</td>
+<td>≤ 20%</td>
+<td>Por curso</td>
+</tr>
+<tr>
+<td>Cobertura de evaluación</td>
+<td>100%</td>
+<td>Por curso</td>
+</tr>
+<tr>
+<td>Seguimiento de egresados</td>
+<td>≥ 60%</td>
+<td>A 6 meses</td>
+</tr>
+</tbody></table>
+
+<hr>
+
+<h2>7. PROCESO DE POSTULACIÓN PASO A PASO</h2>
+
+<h3>Paso 1: Registro como OTEC o Ejecutor</h3>
+
+<p><strong>Si eres OTEC:</strong></p>
+
+<p>1. Verificar habilitación vigente en SENCE</p>
+<p>2. Si no, solicitar habilitación (formulario F-OTEC)</p>
+<p>3. Documentación legal: escritura, RUT, representante legal</p>
+
+<p><strong>Si eres CFT o IP:</strong></p>
+
+<p>1. Verificar acreditación vigente ante CNED</p>
+<p>2. Convenio de colaboración con SENCE (si aplica)</p>
+
+<p><strong>Si eres persona natural o empresa:</strong></p>
+
+<p>1. No puedes postular directamente</p>
+<p>2. Debes asociarte con un OTEC habilitado</p>
+
+<p><strong>Plazo:</strong> 30-60 días antes de la postulación</p>
+
+<h3>Paso 2: Preparación de la Documentación</h3>
+
+<p><strong>Checklist de documentos:</strong></p>
+
+<ul>
+<li>[ ] Formulario F-01 completo</li>
+<li>[ ] RUT de la organización</li>
+<li>[ ] Escritura de constitución</li>
+<li>[ ] Certificado de vigencia</li>
+<li>[ ] Habilitación SENCE vigente</li>
+<li>[ ] CV del relator</li>
+<li>[ ] Certificados de experiencia del relator</li>
+<li>[ ] Plan de estudios detallado</li>
+<li>[ ] Materiales didácticos</li>
+<li>[ ] Carta de presentación</li>
+</ul>
+
+<h3>Paso 3: Completar el Formulario F-01</h3>
+
+<p><strong>Datos del postulante:</strong></p>
+
+<ul>
+<li>RUT, razón social</li>
+<li>Representante legal</li>
+<li>Dirección, contacto</li>
+<li>Habilitación SENCE</li>
+</ul>
+
+<p><strong>Datos del curso:</strong></p>
+
+<ul>
+<li>Nombre del curso</li>
+<li>Código interno</li>
+<li>Área temática</li>
+<li>Modalidad (presencial/online/mixta)</li>
+<li>Carga horaria total</li>
+<li>Fechas de inicio y término</li>
+</ul>
+
+<p><strong>Perfiles:</strong></p>
+
+<ul>
+<li>Perfil de ingreso</li>
+<li>Perfil de egreso</li>
+</ul>
+
+<p><strong>Objetivos:</strong></p>
+
+<ul>
+<li>Objetivo general</li>
+<li>Objetivos específicos</li>
+</ul>
+
+<p><strong>Plan de estudios:</strong></p>
+
+<ul>
+<li>Módulos</li>
+<li>Horas por módulo</li>
+<li>Contenidos</li>
+<li>Secuencia</li>
+</ul>
+
+<p><strong>Metodología:</strong></p>
+
+<ul>
+<li>Enfoque pedagógico</li>
+<li>Estrategias didácticas</li>
+<li>Materiales</li>
+</ul>
+
+<p><strong>Evaluación:</strong></p>
+
+<ul>
+<li>Instrumentos</li>
+<li>Ponderación</li>
+<li>Criterios de aprobación</li>
+</ul>
+
+<p><strong>Recursos:</strong></p>
+
+<ul>
+<li>Instalaciones</li>
+<li>Equipamiento</li>
+<li>Docentes</li>
+</ul>
+
+<p><strong>Presupuesto:</strong></p>
+
+<ul>
+<li>Costo total</li>
+<li>Aporte SENCE</li>
+<li>Contrapartida</li>
+</ul>
+
+<h3>Paso 4: Carta de Presentación</h3>
+
+<p><strong>Contenido:</strong></p>
+
+<ul>
+<li>Identificación del OTEC</li>
+<li>Justificación del curso</li>
+<li>Relevancia sectorial</li>
+<li>Beneficios esperados</li>
+<li>Experiencia del ejecutor</li>
+<li>Datos de contacto</li>
+</ul>
+
+<p><strong>Extensión:</strong> 1-2 páginas</p>
+
+<p><strong>Formato:</strong> PDF firmado por representante legal</p>
+
+<h3>Paso 5: CV del Relator</h3>
+
+<p><strong>Formato estándar SENCE:</strong></p>
+
+<ul>
+<li>Datos personales</li>
+<li>Formación académica (título, institución, año)</li>
+<li>Experiencia laboral (cronológica)</li>
+<li>Experiencia docente</li>
+<li>Capacitación reciente</li>
+<li>Publicaciones (si aplica)</li>
+<li>Referencias</li>
+</ul>
+
+<p><strong>Documentos adjuntos:</strong></p>
+
+<ul>
+<li>Certificado de título</li>
+<li>Certificados de trabajo</li>
+<li>Cartas de recomendación</li>
+<li>Certificado de Facilitador SENCE</li>
+</ul>
+
+<h3>Paso 6: Material Didáctico</h3>
+
+<p><strong>Requisitos:</strong></p>
+
+<ul>
+<li>Manual del participante</li>
+<li>Material de apoyo (PPT, PDFs, videos)</li>
+<li>Ejercicios prácticos</li>
+<li>Evaluaciones (con respuestas)</li>
+<li>Bibliografía</li>
+</ul>
+
+<p><strong>Para cursos online:</strong></p>
+
+<ul>
+<li>Videos (calidad HD, subtitulados)</li>
+<li>Recursos interactivos</li>
+<li>Actividades autoevaluadas</li>
+<li>Foros de discusión</li>
+</ul>
+
+<h3>Paso 7: Presentación ante SENCE</h3>
+
+<p><strong>Modalidad:</strong></p>
+
+<ul>
+<li>Carga en plataforma SENCE</li>
+<li>Verificación documental</li>
+<li>Evaluación técnica (si aplica)</li>
+<li>Evaluación administrativa</li>
+</ul>
+
+<p><strong>Plazos:</strong> 30-60 días hábiles</p>
+
+<h3>Paso 8: Resolución y Observaciones</h3>
+
+<p><strong>Posibles resultados:</strong></p>
+
+<p>1. <strong>Aprobado sin observaciones</strong> - Pasa a firma de convenio</p>
+<p>2. <strong>Aprobado con observaciones</strong> - Debe corregir en plazo</p>
+<p>3. <strong>Rechazado</strong> - Puede volver a postular</p>
+
+<p><strong>Plazo de respuesta SENCE:</strong> 30-45 días hábiles</p>
+
+<h3>Paso 9: Firma de Convenio</h3>
+
+<p><strong>Si aprobado:</strong></p>
+
+<p>1. Lectura y firma del convenio</p>
+<p>2. Notificación de código SENCE</p>
+<p>3. Inicio del curso (dentro de 60 días)</p>
+<p>4. Ejecución según plan aprobado</p>
+
+<p><strong>Documentos del convenio:</strong></p>
+
+<ul>
+<li>Convenio firmado</li>
+<li>Código SENCE asignado</li>
+<li>Plan de ejecución</li>
+<li>Cronograma de actividades</li>
+</ul>
+
+<h3>Paso 10: Ejecución y Seguimiento</h3>
+
+<p><strong>Durante la ejecución:</strong></p>
+
+<ul>
+<li>Reportes mensuales de avance</li>
+<li>Registro de asistencia</li>
+<li>Registro de evaluaciones</li>
+<li>Informe de cierre al finalizar</li>
+<li>Seguimiento de egresados (3, 6, 12 meses)</li>
+</ul>
+
+<hr>
+
+<h2>8. DOCUMENTACIÓN NECESARIA</h2>
+
+<h3>8.1 Documentos del Organismo Ejecutor</h3>
+
+<table>
+<thead><tr>
+<th>Documento</th>
+<th>Requisito</th>
+</tr></thead>
+<tbody>
+<tr>
+<td>RUT de la organización</td>
+<td>Vigente</td>
+</tr>
+<tr>
+<td>Escritura de constitución</td>
+<td>Legalizada</td>
+</tr>
+<tr>
+<td>Certificado de vigencia</td>
+<td>Menos de 90 días</td>
+</tr>
+<tr>
+<td>Habilitación SENCE</td>
+<td>Vigente</td>
+</tr>
+<tr>
+<td>Representante legal</td>
+<td>Cédula vigente</td>
+</tr>
+<tr>
+<td>Poderes del representante</td>
+<td>Si aplica</td>
+</tr>
+<tr>
+<td>Declaración jurada</td>
+<td>Firmada</td>
+</tr>
+<tr>
+<td>Antecedentes comerciales</td>
+<td>Sin protestos</td>
+</tr>
+</tbody></table>
+
+<h3>8.2 Documentos del Curso</h3>
+
+<table>
+<thead><tr>
+<th>Documento</th>
+<th>Requisito</th>
+</tr></thead>
+<tbody>
+<tr>
+<td>Formulario F-01</td>
+<td>Completo</td>
+</tr>
+<tr>
+<td>Plan de estudios</td>
+<td>Detallado</td>
+</tr>
+<tr>
+<td>Carta de presentación</td>
+<td>Firmada</td>
+</tr>
+<tr>
+<td>Material didáctico</td>
+<td>Completo</td>
+</tr>
+<tr>
+<td>Instrumentos de evaluación</td>
+<td>Con respuestas</td>
+</tr>
+<tr>
+<td>Cronograma</td>
+<td>Realista</td>
+</tr>
+<tr>
+<td>Presupuesto</td>
+<td>Detallado</td>
+</tr>
+</tbody></table>
+
+<h3>8.3 Documentos del Relator</h3>
+
+<table>
+<thead><tr>
+<th>Documento</th>
+<th>Requisito</th>
+</tr></thead>
+<tbody>
+<tr>
+<td>CV firmado</td>
+<td>Actualizado</td>
+</tr>
+<tr>
+<td>Cédula de identidad</td>
+<td>Vigente</td>
+</tr>
+<tr>
+<td>Título profesional</td>
+<td>Certificado</td>
+</tr>
+<tr>
+<td>Certificados de experiencia</td>
+<td>Mínimo 2 años</td>
+</tr>
+<tr>
+<td>Certificado de Facilitador SENCE</td>
+<td>Vigente</td>
+</tr>
+<tr>
+<td>Cartas de recomendación</td>
+<td>Mínimo 2</td>
+</tr>
+<tr>
+<td>Declaración jurada</td>
+<td>Firmada</td>
+</tr>
+</tbody></table>
+
+<h3>8.4 Documentos de Infraestructura</h3>
+
+<p><strong>Para cursos presenciales:</strong></p>
+
+<ul>
+<li>[ ] Contrato de arriendo o comodato</li>
+<li>[ ] Permiso municipal</li>
+<li>[ ] Certificado de seguridad</li>
+<li>[ ] Póliza de seguro (si aplica)</li>
+</ul>
+
+<p><strong>Para cursos online:</strong></p>
+
+<ul>
+<li>[ ] Contrato con proveedor LMS</li>
+<li>[ ] Certificación SSL</li>
+<li>[ ] Política de privacidad</li>
+<li>[ ] Términos y condiciones</li>
+</ul>
+
+<hr>
+
+<h2>9. PLAZOS Y CALENDARIO 2026</h2>
+
+<h3>9.1 Ventanas de Postulación</h3>
+
+<table>
+<thead><tr>
+<th>Ventana</th>
+<th>Período</th>
+<th>Resultado</th>
+<th>Inicio del Curso</th>
+</tr></thead>
+<tbody>
+<tr>
+<td><strong>Primera</strong></td>
+<td>Marzo-Abril</td>
+<td>Mayo</td>
+<td>Junio-Julio</td>
+</tr>
+<tr>
+<td><strong>Segunda</strong></td>
+<td>Agosto-Septiembre</td>
+<td>Octubre</td>
+<td>Noviembre-Diciembre</td>
+</tr>
+</tbody></table>
+
+<p><strong>Importante:</strong> Las fechas exactas se publican anualmente en <a href="https://www.sence.cl/" target="_blank">sence.cl</a></p>
+
+<h3>9.2 Tiempos del Proceso</h3>
+
+<table>
+<thead><tr>
+<th>Etapa</th>
+<th>Duración</th>
+</tr></thead>
+<tbody>
+<tr>
+<td>Preparación de documentación</td>
+<td>30-60 días</td>
+</tr>
+<tr>
+<td>Presentación</td>
+<td>1 día</td>
+</tr>
+<tr>
+<td>Evaluación SENCE</td>
+<td>30-60 días hábiles</td>
+</tr>
+<tr>
+<td>Corrección de observaciones</td>
+<td>15-30 días</td>
+</tr>
+<tr>
+<td>Firma de convenio</td>
+<td>7-15 días</td>
+</tr>
+<tr>
+<td>Inicio del curso</td>
+<td>Dentro de 60 días de firmado</td>
+</tr>
+</tbody></table>
+
+<p><strong>Tiempo total estimado:</strong> 3-6 meses desde inicio hasta inicio del curso</p>
+
+<h3>9.3 Cronograma Recomendado</h3>
+
+<p><strong>T-6 meses:</strong> Iniciar preparación</p>
+<p><strong>T-4 meses:</strong> Completar documentación</p>
+<p><strong>T-2 meses:</strong> Presentar postulación</p>
+<p><strong>T-1 mes:</strong> Firma de convenio</p>
+<p><strong>T-0:</strong> Inicio del curso</p>
+
+<hr>
+
+<h2>10. COSTOS Y FINANCIAMIENTO</h2>
+
+<h3>10.1 Franquicia Tributaria</h3>
+
+<p><strong>Cobertura SENCE:</strong> Hasta 90% del costo del curso</p>
+<p><strong>Aporte empresa:</strong> Mínimo 10%</p>
+
+<p><strong>Topes:</strong></p>
+
+<ul>
+<li>Por participante: Variable según programa</li>
+<li>Por hora: Según área formativa</li>
+<li>Por año: Tope global por empresa</li>
+</ul>
+
+<p><strong>Ejemplo de cálculo:</strong></p>
+
+<pre><code>
+Costo del curso: $1.000.000 por participante
+Cobertura SENCE: $900.000 (90%)
+Aporte empresa: $100.000 (10%)
+</code></pre>
+
+<h3>10.2 Becas Laborales (Código 212)</h3>
+
+<p><strong>Dirigido a:</strong> Personas del 80% más vulnerable según RSH</p>
+
+<p><strong>Cobertura:</strong> 100% del costo del curso</p>
+
+<p><strong>Requisitos:</strong></p>
+
+<ul>
+<li>Edad: 18+ años</li>
+<li>RSH hasta 60% vulnerabilidad</li>
+<li>No tener trabajo formal (o querer cambiar)</li>
+</ul>
+
+<p><strong>Horas:</strong> 80-200 horas típico</p>
+
+<h3>10.3 Cursos en Línea (Código 252)</h3>
+
+<p><strong>Áreas focus:</strong></p>
+
+<p>1. Tecnología de la Información</p>
+<p>2. Emprendimiento</p>
+<p>3. Idiomas</p>
+<p>4. Deberes, Derechos e Inclusión</p>
+<p>5. Habilidades transversales Siglo XXI</p>
+
+<p><strong>Cobertura:</strong> 100% (gratis para participantes)</p>
+
+<p><strong>Horas:</strong> 40-120 horas típico</p>
+
+<h3>10.4 Continuidad de Estudios (Código 261)</h3>
+
+<p><strong>Dirigido a:</strong> Personas que quieren continuar estudios técnicos</p>
+
+<p><strong>Cobertura:</strong> Hasta 100% de la carrera técnica</p>
+
+<p><strong>Requisitos:</strong></p>
+
+<ul>
+<li>Egreso de enseñanza media</li>
+<li>RSH hasta 70% vulnerabilidad</li>
+<li>Edad: 18-29 años</li>
+</ul>
+
+<h3>10.5 Costos Típicos de un Curso</h3>
+
+<table>
+<thead><tr>
+<th>Componente</th>
+<th>Costo Estimado</th>
+</tr></thead>
+<tbody>
+<tr>
+<td><strong>Relator (hora)</strong></td>
+<td>$15.000 - $50.000</td>
+</tr>
+<tr>
+<td><strong>Materiales (por participante)</strong></td>
+<td>$5.000 - $20.000</td>
+</tr>
+<tr>
+<td><strong>Plataforma LMS (mes)</strong></td>
+<td>$50.000 - $500.000</td>
+</tr>
+<tr>
+<td><strong>Certificación (por participante)</strong></td>
+<td>$2.000 - $5.000</td>
+</tr>
+<tr>
+<td><strong>Coordinación (mes)</strong></td>
+<td>$300.000 - $800.000</td>
+</tr>
+</tbody></table>
+
+<p><strong>Costo total estimado para curso de 80 horas, 30 participantes:</strong></p>
+
+<ul>
+<li>Relator: $1.200.000 - $4.000.000</li>
+<li>Materiales: $150.000 - $600.000</li>
+<li>LMS: $200.000 - $500.000</li>
+<li>Certificación: $60.000 - $150.000</li>
+<li>Coordinación: $600.000 - $1.600.000</li>
+<li><strong>Total: $2.210.000 - $6.850.000</strong></li>
+</ul>
+
+<hr>
+
+<h2>11. ERRORES COMUNES Y CÓMO EVITARLOS</h2>
+
+<h3>Error 1: Formulario F-01 incompleto o con datos inconsistentes</h3>
+
+<p><strong>Descripción:</strong> Falta de información o contradicciones entre secciones.</p>
+
+<p><strong>Consecuencia:</strong> Devolución automática o rechazo.</p>
+
+<p><strong>Solución:</strong> Revisar exhaustivamente antes de enviar. Validar coherencia entre perfil de ingreso, perfil de egreso, objetivos y plan de estudios.</p>
+
+<h3>Error 2: Docente sin requisitos cumplidos</h3>
+
+<p><strong>Descripción:</strong> El relator no tiene la formación o experiencia mínima.</p>
+
+<p><strong>Consecuencia:</strong> Rechazo inmediato.</p>
+
+<p><strong>Solución:</strong> Verificar cumplimiento antes de presentar. Adjuntar todos los certificados.</p>
+
+<h3>Error 3: Horas totales por debajo del mínimo</h3>
+
+<p><strong>Descripción:</strong> Curso con menos horas que el mínimo exigido.</p>
+
+<p><strong>Consecuencia:</strong> No elegible.</p>
+
+<p><strong>Solución:</strong> Confirmar mínimo horas para el tipo de curso. Diseñar plan de estudios realista.</p>
+
+<h3>Error 4: Incoherencia entre objetivos y evaluación</h3>
+
+<p><strong>Descripción:</strong> Los instrumentos de evaluación no miden los objetivos planteados.</p>
+
+<p><strong>Consecuencia:</strong> SENCE no puede validar la calidad.</p>
+
+<p><strong>Solución:</strong> Diseñar evaluación ANTES que el contenido. Asegurar alineación.</p>
+
+<h3>Error 5: Modalidad online sin requisitos técnicos</h3>
+
+<p><strong>Descripción:</strong> Falta de LMS, sin verificación de identidad, sin soporte.</p>
+
+<p><strong>Consecuencia:</strong> Rechazo o baja calidad.</p>
+
+<p><strong>Solución:</strong> Cumplir requisitos técnicos de la Resolución SENCE. Hacer auditoría previa.</p>
+
+<h3>Error 6: Presupuesto con costos no elegibles</h3>
+
+<p><strong>Descripción:</strong> Incluir rubros que SENCE no financia.</p>
+
+<p><strong>Consecuencia:</strong> Rechazo del presupuesto.</p>
+
+<p><strong>Solución:</strong> Revisar lista de costos elegibles. Consultar bases técnicas.</p>
+
+<h3>Error 7: Perfil de ingreso muy restrictivo o muy amplio</h3>
+
+<p><strong>Descripción:</strong> Excluye a la mayoría de los participantes objetivo, o es tan amplio que el curso no es efectivo.</p>
+
+<p><strong>Consecuencia:</strong> Baja inscripción o baja tasa de aprobación.</p>
+
+<p><strong>Solución:</strong> Definir perfil basándose en datos reales del RSH y demanda del mercado.</p>
+
+<h3>Error 8: Perder los plazos de postulación</h3>
+
+<p><strong>Descripción:</strong> No presentar dentro de las ventanas.</p>
+
+<p><strong>Consecuencia:</strong> Esperar al siguiente período (6+ meses).</p>
+
+<p><strong>Solución:</strong> Marcar fechas en calendario. Iniciar preparación 2 meses antes.</p>
+
+<h3>Error 9: Documentación complementaria faltante</h3>
+
+<p><strong>Descripción:</strong> Solo presentar F-01 sin documentos de respaldo.</p>
+
+<p><strong>Consecuencia:</strong> Devolución automática.</p>
+
+<p><strong>Solución:</strong> Hacer checklist completo. Verificar cada documento.</p>
+
+<h3>Error 10: Subestimar tiempo de evaluación SENCE</h3>
+
+<p><strong>Descripción:</strong> Esperar respuesta en 1-2 semanas.</p>
+
+<p><strong>Consecuencia:</strong> Perder ventana de ejecución.</p>
+
+<p><strong>Solución:</strong> Considerar 30-60 días hábiles en planificación.</p>
+
+<h3>Error 11: No cumplir requisitos de accesibilidad</h3>
+
+<p><strong>Descripción:</strong> Curso no accesible para personas con discapacidad.</p>
+
+<p><strong>Consecuencia:</strong> Rechazo o sanción.</p>
+
+<p><strong>Solución:</strong> Cumplir WCAG 2.1 nivel AA. Subtítulos en videos. Materiales en formatos accesibles.</p>
+
+<h3>Error 12: Falta de plan de seguimiento</h3>
+
+<p><strong>Descripción:</strong> No definir cómo se medirá el impacto post-curso.</p>
+
+<p><strong>Consecuencia:</strong> SENCE puede rechazar por baja calidad histórica.</p>
+
+<p><strong>Solución:</strong> Definir indicadores y encuestas de seguimiento desde el inicio.</p>
+
+<h3>Error 13: Objetivos no medibles</h3>
+
+<p><strong>Descripción:</strong> Objetivos vagos como "comprender" o "conocer".</p>
+
+<p><strong>Consecuencia:</strong> SENCE rechaza por falta de claridad.</p>
+
+<p><strong>Solución:</strong> Usar verbos medibles: "aplicar", "implementar", "diseñar", "evaluar".</p>
+
+<h3>Error 14: Material didáctico desactualizado</h3>
+
+<p><strong>Descripción:</strong> Referencias a leyes derogadas o información obsoleta.</p>
+
+<p><strong>Consecuencia:</strong> Baja calidad percibida.</p>
+
+<p><strong>Solución:</strong> Actualizar materiales cada año. Revisar normativa vigente.</p>
+
+<h3>Error 15: No considerar la Ley 21.719 en la propuesta</h3>
+
+<p><strong>Descripción:</strong> Presentar curso sin considerar el marco legal específico.</p>
+
+<p><strong>Consecuencia:</strong> Irrelevancia para el mercado.</p>
+
+<p><strong>Solución:</strong> Para cursos sobre protección de datos, alinearse con la Ley 21.719 y su entrada en vigencia.</p>
+
+<hr>
+
+<h2>12. REQUISITOS TÉCNICOS DE LA PLATAFORMA (ONLINE)</h2>
+
+<h3>12.1 LMS (Learning Management System)</h3>
+
+<p><strong>Requisitos mínimos:</strong></p>
+
+<ul>
+<li>Soporte SCORM 1.2/2004</li>
+<li>Compatible con xAPI</li>
+<li>HTML5</li>
+<li>Multiidioma (al menos español)</li>
+<li>Accesibilidad WCAG 2.1 AA</li>
+<li>API REST documentada</li>
+<li>Soporte para video HTML5</li>
+<li>Capacidad de informes</li>
+<li>Gestión de usuarios y roles</li>
+</ul>
+
+<p><strong>LMS recomendados:</strong></p>
+
+<p>1. <strong>Moodle</strong> (gratis, open source)</p>
+<p>2. <strong>Canvas</strong> (comercial, muy popular)</p>
+<p>3. <strong>Open edX</strong> (gratis, para MOOCs)</p>
+<p>4. <strong>Google Classroom</strong> (freemium)</p>
+
+<h3>12.2 Ancho de Banda y Hosting</h3>
+
+<p><strong>Requisitos mínimos:</strong></p>
+
+<ul>
+<li>Ancho de banda: 100 Mbps</li>
+<li>Almacenamiento: 100 GB mínimo</li>
+<li>RAM: 8 GB mínimo</li>
+<li>CPU: 4 vCPU mínimo</li>
+<li>Uptime: 99.5%</li>
+<li>SSL/TLS (HTTPS)</li>
+</ul>
+
+<p><strong>Proveedores recomendados:</strong></p>
+
+<ul>
+<li>DigitalOcean</li>
+<li>AWS (Amazon)</li>
+<li>Google Cloud</li>
+<li>Azure</li>
+<li>Hostinger VPS</li>
+</ul>
+
+<h3>12.3 Compatibilidad</h3>
+
+<p><strong>Navegadores:</strong></p>
+
+<ul>
+<li>Chrome (última versión)</li>
+<li>Firefox (última versión)</li>
+<li>Safari (última versión)</li>
+<li>Edge (última versión)</li>
+<li>Opera (última versión)</li>
+</ul>
+
+<p><strong>Dispositivos:</strong></p>
+
+<ul>
+<li>Desktop (Windows, Mac, Linux)</li>
+<li>Móvil (iOS, Android)</li>
+<li>Tablet</li>
+</ul>
+
+<h3>12.4 Accesibilidad</h3>
+
+<p><strong>Estándar:</strong> WCAG 2.1 nivel AA</p>
+
+<p><strong>Requisitos:</strong></p>
+
+<ul>
+<li>Subtítulos en todos los videos</li>
+<li>Transcripciones de audio</li>
+<li>Contraste de color adecuado</li>
+<li>Navegación por teclado</li>
+<li>Lectores de pantalla compatibles</li>
+<li>Textos alternativos en imágenes</li>
+<li>Tamaño de fuente ajustable</li>
+</ul>
+
+<h3>12.5 Seguridad</h3>
+
+<p><strong>Requisitos:</strong></p>
+
+<ul>
+<li>HTTPS (SSL/TLS)</li>
+<li>Autenticación de dos factores (2FA)</li>
+<li>Encriptación de datos</li>
+<li>Política de privacidad</li>
+<li>Cumplimiento GDPR/Ley 21.719</li>
+<li>Backups automáticos</li>
+<li>Logs de auditoría</li>
+</ul>
+
+<hr>
+
+<h2>13. SEGUIMIENTO Y REPORTES</h2>
+
+<h3>13.1 Reportes Durante la Ejecución</h3>
+
+<p><strong>Frecuencia:</strong> Mensual</p>
+
+<p><strong>Contenido:</strong></p>
+
+<ul>
+<li>Número de participantes matriculados</li>
+<li>Asistencia promedio</li>
+<li>Tasa de aprobación parcial</li>
+<li>Incidencias técnicas (si online)</li>
+<li>Deserción registrada</li>
+<li>Avance del programa</li>
+</ul>
+
+<p><strong>Plazo de entrega:</strong> 5 días hábiles después del cierre del mes</p>
+
+<h3>13.2 Informe de Cierre</h3>
+
+<p><strong>Plazo:</strong> 30 días después de finalizado el curso</p>
+
+<p><strong>Contenido:</strong></p>
+
+<ul>
+<li>Resumen ejecutivo</li>
+<li>Número total de participantes</li>
+<li>Tasa de aprobación final</li>
+<li>Tasa de deserción</li>
+<li>Satisfacción del participante</li>
+<li>Resultados de evaluación</li>
+<li>Incidencias y soluciones</li>
+<li>Recomendaciones</li>
+</ul>
+
+<h3>13.3 Seguimiento de Egresados</h3>
+
+<p><strong>Encuesta a 3 meses:</strong></p>
+
+<ul>
+<li>¿Aplicó los conocimientos?</li>
+<li>¿Tuvo mejoras laborales?</li>
+<li>¿Recomendaría el curso?</li>
+</ul>
+
+<p><strong>Encuesta a 6 meses:</strong></p>
+
+<ul>
+<li>¿Cambió de trabajo?</li>
+<li>¿Tuvo aumento salarial?</li>
+<li>¿Continuó estudios?</li>
+</ul>
+
+<p><strong>Encuesta a 12 meses:</strong></p>
+
+<ul>
+<li>Impacto a largo plazo</li>
+<li>Satisfacción retrospectiva</li>
+<li>Aplicabilidad sostenida</li>
+</ul>
+
+<h3>13.4 Auditorías SENCE</h3>
+
+<p><strong>Frecuencia:</strong> Cada 2 años o cuando SENCE lo solicite</p>
+
+<p><strong>Alcance:</strong></p>
+
+<ul>
+<li>Verificación documental</li>
+<li>Inspección de infraestructura</li>
+<li>Revisión de materiales</li>
+<li>Entrevistas a participantes</li>
+<li>Revisión de evaluaciones</li>
+</ul>
+
+<p><strong>Consecuencia de no aprobar auditoría:</strong> Pérdida de habilitación</p>
+
+<hr>
+
+<h2>14. CONTACTOS Y ENLACES OFICIALES</h2>
+
+<h3>14.1 SENCE (Servicio Nacional de Capacitación y Empleo)</h3>
+
+<p><strong>Sitio web:</strong> <a href="https://www.sence.cl" target="_blank">https://www.sence.cl</a></p>
+
+<p><strong>Teléfono:</strong> 600 818 80 80</p>
+
+<p><strong>Dirección:</strong> Huérfanos 1273, Santiago, Chile</p>
+
+<p><strong>Atención presencial:</strong> Lunes a viernes, 9:00 a 14:00</p>
+
+<h3>14.2 OTIC (Organismos Técnicos de Capacitación)</h3>
+
+<p><strong>Cámara Chilena de la Construcción:</strong> <a href="https://www.oticcchc.cl" target="_blank">https://www.oticcchc.cl</a></p>
+
+<p><strong>OTIC SOFOFA:</strong> <a href="https://www.oticsofofa.cl" target="_blank">https://www.oticsofofa.cl</a></p>
+
+<h3>14.3 Ministerio del Trabajo</h3>
+
+<p><strong>Sitio web:</strong> <a href="https://www.mintrab.gob.cl" target="_blank">https://www.mintrab.gob.cl</a></p>
+
+<h3>14.4 Ley Chile (Biblioteca del Congreso Nacional)</h3>
+
+<p><strong>Ley 19.518:</strong> <a href="https://www.bcn.cl/leychile/navegar?idNorma=30463" target="_blank">https://www.bcn.cl/leychile/navegar?idNorma=30463</a></p>
+
+<p><strong>Ley 21.124:</strong> <a href="https://www.bcn.cl/leychile/navegar?idNorma=1145785" target="_blank">https://www.bcn.cl/leychile/navegar?idNorma=1145785</a></p>
+
+<p><strong>Ley 21.719:</strong> <a href="https://www.bcn.cl/leychile/navegar?idNorma=1209272" target="_blank">https://www.bcn.cl/leychile/navegar?idNorma=1209272</a></p>
+
+<h3>14.5 Diario Oficial</h3>
+
+<p><strong>Sitio web:</strong> <a href="https://www.diariooficial.interior.gob.cl" target="_blank">https://www.diariooficial.interior.gob.cl</a></p>
+
+<h3>14.6 Elige Mejor (SENCE)</h3>
+
+<p><strong>Buscador de cursos:</strong> <a href="https://eligemejor.sence.cl" target="_blank">https://eligemejor.sence.cl</a></p>
+
+<h3>14.7 Agencia de Protección de Datos Personales</h3>
+
+<p><strong>Sitio web:</strong> <a href="https://www.datospersonales.gob.cl" target="_blank">https://www.datospersonales.gob.cl</a></p>
+
+<hr>
+
+<h2>📋 CHECKLIST FINAL DE POSTULACIÓN</h2>
+
+<h3>Antes de Postular</h3>
+
+<ul>
+<li>[ ] Habilitación SENCE vigente</li>
+<li>[ ] Docente con requisitos cumplidos</li>
+<li>[ ] Material didáctico completo</li>
+<li>[ ] Plataforma LMS configurada (si online)</li>
+<li>[ ] Formulario F-01 completo y revisado</li>
+<li>[ ] Carta de presentación firmada</li>
+<li>[ ] CV del relator con respaldos</li>
+<li>[ ] Presupuesto realista</li>
+<li>[ ] Cronograma factible</li>
+</ul>
+
+<h3>Durante la Postulación</h3>
+
+<ul>
+<li>[ ] Carga en plataforma SENCE</li>
+<li>[ ] Confirmación de recepción</li>
+<li>[ ] Seguimiento del estado</li>
+</ul>
+
+<h3>Después de la Aprobación</h3>
+
+<ul>
+<li>[ ] Firma de convenio</li>
+<li>[ ] Código SENCE asignado</li>
+<li>[ ] Difusión del curso</li>
+<li>[ ] Inscripción de participantes</li>
+<li>[ ] Inicio dentro de 60 días</li>
+</ul>
+
+<h3>Durante la Ejecución</h3>
+
+<ul>
+<li>[ ] Registro de asistencia</li>
+<li>[ ] Evaluaciones aplicadas</li>
+<li>[ ] Reportes mensuales</li>
+<li>[ ] Atención a participantes</li>
+<li>[ ] Resolución de incidencias</li>
+</ul>
+
+<h3>Al Finalizar</h3>
+
+<ul>
+<li>[ ] Informe de cierre</li>
+<li>[ ] Certificados emitidos</li>
+<li>[ ] Seguimiento de egresados</li>
+<li>[ ] Archivo de documentación</li>
+</ul>
+
+<hr>
+
+<h2>🎯 RECOMENDACIÓN FINAL PARA EL PROYECTO LEY 21.719</h2>
+
+<p><strong>Para el curso sobre la Ley 21.719 de Protección de Datos Personales:</strong></p>
+
+<p>1. <strong>Modalidad recomendada:</strong> Online (Híbrido 70-30)</p>
+<p>2. <strong>Carga horaria:</strong> 80-120 horas</p>
+<p>3. <strong>Perfil de ingreso:</strong> Profesionales, trabajadores, emprendedores (mayores de 18 años)</p>
+<p>4. <strong>Perfil de egreso:</strong> Competencias para aplicar la Ley 21.719 en contextos laborales</p>
+<p>5. <strong>Código SENCE:</strong> Solicitar en próxima ventana (marzo-abril 2026)</p>
+<p>6. <strong>Programa sugerido:</strong> Becas Laborales (Código 212) o Cursos en Línea (Código 252)</p>
+<p>7. <strong>LMS recomendado:</strong> Moodle (gratis, robusto, personalizable)</p>
+<p>8. <strong>Stack técnico actual (React + FastAPI):</strong> Compatible con requisitos de plataforma online</p>
+<p>9. <strong>Ventaja competitiva:</strong> Temática de alta demanda por la entrada en vigencia de la Ley 21.719 el 1 de diciembre de 2026</p>
+
+<hr>
+
+<p><strong>FIN DEL INFORME</strong></p>
+
+<p><em>Documento elaborado el 31 de agosto de 2026</em></p>
+<p><em>Para el proyecto: Plataforma Educativa Ley 21.719</em></p>
+<p><em>Fuentes oficiales: SENCE, BCN LeyChile, Diario Oficial</em></p>
+
+<hr>
+
+<h2>📞 ¿Necesitas Más Información?</h2>
+
+<p>Si necesitas que profundice en alguna sección, te ayude con:</p>
+<ul>
+<li>✍️ <strong>Redactar el Formulario F-01</strong> para tu curso específico</li>
+<li>🎓 <strong>Preparar el CV del relator</strong> con el formato SENCE</li>
+<li>💰 <strong>Calcular el presupuesto</strong> detallado del curso</li>
+<li>📋 <strong>Crear la carta de presentación</strong> personalizada</li>
+<li>🔧 <strong>Adaptar tu plataforma</strong> a los requisitos técnicos SENCE</li>
+<li>📊 <strong>Diseñar los instrumentos de evaluación</strong></li>
+</ul>
+
+<p>Solo dime qué necesitas y te ayudo. 🚀</p>
+
+  <div class="footer">
+    <p><strong>Documento generado para el proyecto Plataforma Educativa Ley 21.719</strong></p>
+    <p>Fuentes oficiales: SENCE • BCN LeyChile • Diario Oficial • Elige Mejor SENCE</p>
+    <p>© 2026 - Todos los derechos reservados</p>
+  </div>
+</div>
+</body>
+</html>

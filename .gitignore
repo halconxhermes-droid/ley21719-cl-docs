@@ -1,0 +1,12 @@
+# Documentos generados localmente
+.venv-pdf/
+__pycache__/
+*.pyc
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Editor
+.vscode/
+.idea/
